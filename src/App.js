@@ -34,7 +34,7 @@ function App() {
           <EventForm
             onEventCreated={() => {
               fetchEvents();
-              setShowForm(false); // ocultar después de guardar
+              setShowForm(false);
             }}
             editingEvent={editingEvent}
             onEventUpdated={() => {
